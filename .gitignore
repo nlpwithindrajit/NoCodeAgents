@@ -1,0 +1,19 @@
+# Source decks and any export of them. These carry third-party branding and must not be
+# published to this repository. Course docs reference the deck by module and slide number
+# instead of reproducing it.
+*.pptx
+*.ppt
+*.pdf
+*.key
+
+# Extracted deck contents (logos, template imagery, slide media)
+deck/
+deck-text.md
+**/deck-media/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
